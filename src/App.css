@@ -1,0 +1,22 @@
+.App {
+  width: 50%;
+  margin: auto;
+  padding: 20px;
+}
+
+.post-form textarea {
+  width: 100%;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.post-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 20px;
+  background: #f9f9f9;
+}
+
+.comments-section {
+  margin-top: 10px;
+}
